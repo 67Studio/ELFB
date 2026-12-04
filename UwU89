@@ -2402,6 +2402,6 @@
       "category": "Español"
     }
   ],
-  "maintenance": false,
+  "maintenance": true,
   "message": "KAZE BORRADO."
 }
